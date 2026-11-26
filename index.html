@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>We'll miss you, Samson</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Farewell notes from the team — kept as a memory.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f6f1e7;
+  --bg-dot: #e6dccb;
+  --ink: #1f2430;
+  --ink-soft: #5b6070;
+  --accent: #d9603b;
+  --accent-soft: #f3d9c9;
+  --card-shadow: 0 1px 2px rgba(40, 30, 20, .06), 0 8px 24px -12px rgba(40, 30, 20, .18);
+  --chip-bg: rgba(255,255,255,.7);
+  --chip-border: #e2d8c6;
+  --c1: #fffdf8; --c2: #fbeee8; --c3: #eef3ea; --c4: #eaf1f6; --c5: #fbf3dc; --c6: #f1ecf6;
+  --t1: rgba(217, 96, 59, .55); --t2: rgba(122, 160, 120, .55); --t3: rgba(110, 150, 190, .55);
+  --t4: rgba(228, 184, 72, .6); --t5: rgba(160, 130, 190, .55);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171c; --bg-dot: #23262e; --ink: #ece7dd; --ink-soft: #a3a6b0;
+    --accent: #f08a62; --accent-soft: #3a2a24;
+    --card-shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+    --chip-bg: rgba(255,255,255,.04); --chip-border: #31343d;
+    --c1: #1f2229; --c2: #262025; --c3: #1e2420; --c4: #1d2229; --c5: #25231c; --c6: #221f28;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171c; --bg-dot: #23262e; --ink: #ece7dd; --ink-soft: #a3a6b0;
+  --accent: #f08a62; --accent-soft: #3a2a24;
+  --card-shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+  --chip-bg: rgba(255,255,255,.04); --chip-border: #31343d;
+  --c1: #1f2229; --c2: #262025; --c3: #1e2420; --c4: #1d2229; --c5: #25231c; --c6: #221f28;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--bg-dot) 1px, transparent 1px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font: 400 16px/1.6 "Inter", system-ui, sans-serif;
+  transition: background-color .3s, color .3s;
+}
+img { max-width: 100%; display: block; }
+button { font: inherit; color: inherit; }
+
+/* ---------- Hero ---------- */
+.hero {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px 40px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.eyebrow {
+  font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 16px;
+}
+h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(44px, 7vw, 84px);
+  line-height: 1.02;
+  letter-spacing: -.02em;
+  margin: 0;
+}
+h1 em { font-style: italic; color: var(--accent); }
+.wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s ease-in-out 1s 2; }
+@keyframes wave { 0%,60%,100% { transform: rotate(0) } 10%,30% { transform: rotate(14deg) } 20% { transform: rotate(-8deg) } 40% { transform: rotate(-4deg) } 50% { transform: rotate(10deg) } }
+.lede {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 22px; line-height: 1.45; color: var(--ink-soft);
+  margin: 20px 0 32px; max-width: 32ch;
+}
+.stats { display: flex; gap: 32px; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.stats li { display: flex; flex-direction: column; }
+.stats b { font-family: "Fraunces", serif; font-size: 34px; font-weight: 600; line-height: 1; }
+.stats span { font-size: 13px; color: var(--ink-soft); margin-top: 6px; }
+
+.polaroid {
+  justify-self: center;
+  background: #fff;
+  padding: 14px 14px 18px;
+  box-shadow: 0 2px 4px rgba(0,0,0,.08), 0 24px 48px -20px rgba(40,30,20,.45);
+  transform: rotate(3deg);
+  max-width: 340px;
+  position: relative;
+  transition: transform .4s cubic-bezier(.2,.8,.2,1);
+}
+.polaroid:hover { transform: rotate(0deg) scale(1.02); }
+.polaroid img { aspect-ratio: 4/5; object-fit: cover; object-position: 50% 25%; width: 100%; }
+.polaroid figcaption {
+  font-family: "Caveat", cursive; font-size: 26px; color: #2a2a2a; text-align: center; margin-top: 10px;
+}
+.polaroid::before {
+  content: ""; position: absolute; top: -14px; left: 50%; width: 110px; height: 30px;
+  transform: translateX(-50%) rotate(-4deg);
+  background: var(--t4);
+}
+
+/* ---------- Toolbar ---------- */
+.toolbar {
+  position: sticky; top: 0; z-index: 5;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--chip-border);
+}
+.toolbar-inner {
+  max-width: 1280px; margin: 0 auto; padding: 12px 24px;
+  display: flex; gap: 10px; align-items: center;
+}
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; flex: 1; padding: 2px 0; }
+.chips::-webkit-scrollbar { display: none; }
+.chips-label { font-size: 13px; color: var(--ink-soft); white-space: nowrap; margin-right: 4px; align-self: center; }
+.chip {
+  border: 1px solid var(--chip-border); background: var(--chip-bg);
+  border-radius: 999px; padding: 6px 14px; font-size: 14px; cursor: pointer; white-space: nowrap;
+  transition: background .2s, border-color .2s, color .2s;
+}
+.chip small { color: var(--ink-soft); margin-left: 4px; font-size: 12px; }
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip[aria-pressed="true"] small { color: rgba(255,255,255,.8); }
+.icon-btn {
+  width: 38px; height: 38px; flex: none; border-radius: 50%;
+  border: 1px solid var(--chip-border); background: var(--chip-bg); cursor: pointer;
+  display: grid; place-items: center; font-size: 16px;
+}
+.icon-btn:hover { border-color: var(--accent); }
+
+/* ---------- Wall ---------- */
+.wall {
+  max-width: 1280px; margin: 0 auto; padding: 40px 24px 24px;
+  columns: 4 280px; column-gap: 28px;
+}
+.note {
+  break-inside: avoid;
+  margin: 0 0 32px;
+  background: var(--c);
+  border-radius: 6px;
+  padding: 28px 24px 20px;
+  box-shadow: var(--card-shadow);
+  position: relative;
+  transform: rotate(var(--r, 0deg));
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s, opacity .3s, filter .3s;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  display: block;
+}
+.note:hover, .note:focus-visible { transform: rotate(0deg) translateY(-3px); outline: none; }
+.note:focus-visible { box-shadow: var(--card-shadow), 0 0 0 3px var(--accent); }
+.note::before {
+  content: ""; position: absolute; top: -11px; left: var(--tx, 40%); width: 84px; height: 24px;
+  background: var(--tape); transform: rotate(var(--tr, -3deg));
+  mask: linear-gradient(90deg, transparent 0 2px, #000 2px calc(100% - 2px), transparent 0);
+}
+.note.dim { opacity: .28; filter: grayscale(.6); }
+.note .media {
+  margin: -8px -8px 18px; border-radius: 4px; overflow: hidden;
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+}
+.note .media img { width: 100%; height: auto; }
+.note .body {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 17px; line-height: 1.55;
+  color: var(--ink);
+  max-height: 22em; overflow: hidden;
+  -webkit-mask-image: linear-gradient(#000 75%, transparent);
+          mask-image: linear-gradient(#000 75%, transparent);
+}
+.note .body.short { max-height: none; -webkit-mask-image: none; mask-image: none; }
+.note .body p { margin: 0 0 .8em; }
+.note .body p:last-child { margin-bottom: 0; }
+mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 2px; }
+.note footer {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin-top: 16px; gap: 12px;
+}
+.sig { font-family: "Caveat", cursive; font-size: 28px; line-height: 1; font-weight: 700; color: var(--ink); }
+.sig::before { content: "— "; color: var(--ink-soft); font-weight: 500; }
+.meta { font-size: 12px; color: var(--ink-soft); white-space: nowrap; }
+.more { font-size: 12px; color: var(--accent); font-weight: 600; }
+
+/* ---------- Reader ---------- */
+dialog {
+  border: 0; padding: 0; border-radius: 10px;
+  width: min(720px, calc(100vw - 32px)); max-height: calc(100dvh - 48px);
+  background: var(--c, var(--c1)); color: var(--ink);
+  box-shadow: 0 40px 100px -20px rgba(0,0,0,.5);
+}
+dialog::backdrop { background: rgba(20, 18, 15, .55); backdrop-filter: blur(4px); }
+dialog[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1); }
+@keyframes rise { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+.reader { padding: 40px 48px 36px; position: relative; }
+.reader .media { margin: 0 0 24px; border-radius: 6px; overflow: hidden; }
+.reader .media img { width: 100%; max-height: 60vh; object-fit: contain; background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.reader .body { font-family: "Newsreader", Georgia, serif; font-size: 20px; line-height: 1.6; }
+.reader .body p { margin: 0 0 1em; }
+.reader .sig { font-size: 36px; margin-top: 20px; display: block; }
+.reader-nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; border-top: 1px solid color-mix(in srgb, var(--ink) 10%, transparent); position: sticky; bottom: 0; background: inherit; }
+.reader-nav button { background: none; border: 0; cursor: pointer; font-size: 14px; color: var(--ink-soft); padding: 8px 10px; border-radius: 6px; }
+.reader-nav button:hover { color: var(--accent); }
+.reader-count { font-size: 13px; color: var(--ink-soft); }
+.close { position: absolute; top: 12px; right: 12px; }
+
+/* ---------- Footer ---------- */
+.end {
+  text-align: center; padding: 40px 24px 72px; color: var(--ink-soft);
+}
+.end .sig { font-size: 40px; display: block; color: var(--accent); margin-bottom: 8px; }
+.end .sig::before { content: none; }
+.end p { margin: 4px 0; font-size: 14px; }
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; padding: 48px 16px 24px; gap: 40px; }
+  .polaroid { max-width: 260px; order: -1; }
+  .lede { font-size: 19px; }
+  .toolbar-inner { padding: 10px 16px; }
+  .chips-label { display: none; }
+  .wall { padding: 32px 16px 16px; }
+  .reader { padding: 32px 22px 24px; }
+  .reader .body { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .note, .polaroid { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div>
+    <p class="eyebrow">A farewell · 2026</p>
+    <h1>We'll miss you, <em>Samson</em> <span class="wave" aria-hidden="true">👋</span></h1>
+    <p class="lede" id="subtitle"></p>
+    <ul class="stats">
+      <li><b id="stat-notes">28</b><span>notes from the team</span></li>
+      <li><b id="stat-words">—</b><span>words of thanks</span></li>
+      <li><b id="stat-runs">—</b><span>mentions of runs</span></li>
+    </ul>
+  </div>
+  <figure class="polaroid">
+    <img src="assets/media/shuqing.jpg" alt="Samson smiling in the office, striking a pose">
+    <figcaption>the man, the hair, the legend</figcaption>
+  </figure>
+</header>
+
+<nav class="toolbar" aria-label="Filter notes">
+  <div class="toolbar-inner">
+    <span class="chips-label">What people remember:</span>
+    <div class="chips" id="chips" role="group"></div>
+    <button class="icon-btn" id="theme" title="Toggle dark mode" aria-label="Toggle dark mode">◐</button>
+  </div>
+</nav>
+
+<main class="wall" id="wall"></main>
+
+<footer class="end">
+  <span class="sig">Keep in touch, Samson.</span>
+  <p>Messages collected on a RecoCards board, April 2026 — kept here so they don't get lost.</p>
+</footer>
+
+<dialog id="reader" aria-label="Read note">
+  <div class="reader">
+    <button class="icon-btn close" id="close" aria-label="Close">✕</button>
+    <div id="reader-content"></div>
+  </div>
+  <div class="reader-nav">
+    <button id="prev">← Previous</button>
+    <span class="reader-count" id="reader-count"></span>
+    <button id="next">Next →</button>
+  </div>
+</dialog>
+
+<script src="assets/data.js"></script>
+<script>
+(() => {
+  const { notes, subtitle } = window.BOARD;
+  const $ = (s) => document.querySelector(s);
+  const COLORS = ['--c1', '--c2', '--c3', '--c4', '--c5', '--c6'];
+  const TAPES = ['--t1', '--t2', '--t3', '--t4', '--t5'];
+
+  const THEMES = [
+    { label: 'Calm under pressure', re: /\b(calm\w*|steady|steadiness|faze|fluster|stride|collected)\b/gi },
+    { label: 'Positive energy', re: /\b(positiv\w*|energy|optimis\w*|upbeat|joy\w*|laugh\w*|lightness)\b/gi },
+    { label: 'Reliable', re: /\b(reliab\w*|dependab\w*|rely|trustworthy|pillar)\b/gi },
+    { label: 'Mentor', re: /\b(mentor|shifu|senpai|guid\w*|teach|taught|showing me the ropes|learn\w*)\b/gi },
+    { label: 'Runs', re: /\b(runs?|running)\b/gi },
+    { label: 'The hair', re: /\b(hair|mad scientist)\b/gi },
+    { label: 'PET', re: /\bPET\b/g },
+    { label: 'Food, tea & karaoke', re: /\b(hotpot|karaoke|yakun|lunch\w*|tea|coffee|food)\b/gi },
+    { label: 'Side projects', re: /\b(side (?:projects?|hustle)|passion projects|bots|carpentry|agent)\b/gi },
+  ];
+
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const render = (text, re) => {
+    let html = esc(text);
+    if (re) html = html.replace(new RegExp(re.source, re.flags), '<mark>$&</mark>');
+    return html.split(/\n{2,}/).map((p) => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
+  };
+  const words = (t) => (t.match(/[\p{L}\p{N}']+/gu) || []).length;
+
+  // Hero stats
+  $('#subtitle').textContent = subtitle;
+  $('#stat-notes').textContent = notes.length;
+  $('#stat-words').textContent = notes.reduce((n, x) => n + words(x.text), 0).toLocaleString();
+  $('#stat-runs').textContent = notes.reduce((n, x) => n + (x.text.match(THEMES[4].re) || []).length, 0);
+
+  // Stable pseudo-random per note so layout doesn't jump between visits
+  const rand = (i, salt) => { const x = Math.sin(i * 9301 + salt * 49297) * 233280; return x - Math.floor(x); };
+
+  const wall = $('#wall');
+  let active = null;
+  const cards = notes.map((n, i) => {
+    const el = document.createElement('button');
+    el.className = 'note';
+    el.style.setProperty('--c', `var(${COLORS[i % COLORS.length]})`);
+    el.style.setProperty('--tape', `var(${TAPES[Math.floor(rand(i, 1) * TAPES.length)]})`);
+    el.style.setProperty('--r', `${(rand(i, 2) - 0.5) * 2.4}deg`);
+    el.style.setProperty('--tr', `${(rand(i, 3) - 0.5) * 10}deg`);
+    el.style.setProperty('--tx', `${20 + rand(i, 4) * 45}%`);
+    el.setAttribute('aria-label', `Note from ${n.name}`);
+    wall.appendChild(el);
+    el.addEventListener('click', () => openReader(i));
+    return el;
+  });
+
+  function paint() {
+    const re = active && active.re;
+    notes.forEach((n, i) => {
+      const long = words(n.text) > 170;
+      cards[i].innerHTML = `
+        ${n.media ? `<div class="media"><img src="assets/media/${n.media}" alt="" loading="lazy" decoding="async"></div>` : ''}
+        <div class="body${long ? '' : ' short'}">${render(n.text, re)}</div>
+        <footer>
+          <span class="sig">${esc(n.name)}</span>
+          <span class="meta">${long ? '<span class="more">Read all</span>' : ''}${n.likes ? ` ♥ ${n.likes}` : ''}</span>
+        </footer>`;
+      const hit = !re || new RegExp(re.source, re.flags).test(n.text);
+      cards[i].classList.toggle('dim', !hit);
+    });
+  }
+
+  // Theme chips
+  const chips = $('#chips');
+  THEMES.forEach((t) => {
+    const count = notes.filter((n) => new RegExp(t.re.source, t.re.flags).test(n.text)).length;
+    if (!count) return;
+    const b = document.createElement('button');
+    b.className = 'chip';
+    b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = `${esc(t.label)}<small>${count}</small>`;
+    b.addEventListener('click', () => {
+      active = active === t ? null : t;
+      chips.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b && active === t)));
+      paint();
+    });
+    chips.appendChild(b);
+  });
+
+  // Reader
+  const dlg = $('#reader');
+  let current = 0;
+  function openReader(i) {
+    current = (i + notes.length) % notes.length;
+    const n = notes[current];
+    dlg.style.setProperty('--c', `var(${COLORS[current % COLORS.length]})`);
+    $('#reader-content').innerHTML = `
+      ${n.media ? `<div class="media"><img src="assets/media/${n.media}" alt=""></div>` : ''}
+      <div class="body">${render(n.text, active && active.re)}</div>
+      <span class="sig">${esc(n.name)}</span>`;
+    $('#reader-count').textContent = `${current + 1} of ${notes.length}`;
+    if (!dlg.open) dlg.showModal();
+    dlg.querySelector('.reader').scrollIntoView({ block: 'start' });
+    dlg.scrollTop = 0;
+  }
+  $('#close').addEventListener('click', () => dlg.close());
+  $('#prev').addEventListener('click', () => openReader(current - 1));
+  $('#next').addEventListener('click', () => openReader(current + 1));
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  document.addEventListener('keydown', (e) => {
+    if (!dlg.open) return;
+    if (e.key === 'ArrowRight') openReader(current + 1);
+    if (e.key === 'ArrowLeft') openReader(current - 1);
+  });
+
+  // Dark mode toggle (remembered per browser)
+  const root = document.documentElement;
+  try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch (e) {}
+  $('#theme').addEventListener('click', () => {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  });
+
+  paint();
+})();
+</script>
+</body>
+</html>
